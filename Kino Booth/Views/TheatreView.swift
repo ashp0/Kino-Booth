@@ -8,7 +8,7 @@ import SwiftUI
 
 struct TheatreView: View {
     @StateObject private var viewModel = TheatreSidebarViewModel()
-        
+
     var body: some View {
         NavigationSplitView {
             TheatreSidebar(viewModel: viewModel)
@@ -16,9 +16,6 @@ struct TheatreView: View {
             TheatreContentView(viewModel: viewModel)
         }
         .navigationTitle("Kino Booth")
+        .navigationSplitViewStyle(.balanced)
     }
-}
-
-#Preview {
-    TheatreView()
 }

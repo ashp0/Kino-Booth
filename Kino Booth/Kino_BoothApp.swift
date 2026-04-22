@@ -11,7 +11,7 @@ import SwiftUI
 struct Kino_BoothApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            TheatreView()
         }
     }
 }
